@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const CTASection = () => {
   return (
@@ -12,15 +13,15 @@ const CTASection = () => {
             eCommerce Brand?
           </h2>
           <p className="text-footer-foreground max-w-xl mx-auto mb-8">
-            Join 100+ brands that trust PeaceAgency to drive growth, increase conversions, and maximize revenue.
+            Join 100+ brands that trust DeePeace Agency to drive growth, increase conversions, and maximize revenue.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
-            <a href="#contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-opacity">
+            <Link to="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-opacity">
               Start Your Project <ArrowRight className="w-4 h-4" />
-            </a>
-            <a href="#portfolio" className="inline-flex items-center gap-2 px-6 py-3 border border-footer-foreground/30 text-cta-foreground font-medium rounded-lg hover:bg-cta-foreground/5 transition-colors">
+            </Link>
+            <Link to="/portfolio" className="inline-flex items-center gap-2 px-6 py-3 border border-footer-foreground/30 text-cta-foreground font-medium rounded-lg hover:bg-cta-foreground/5 transition-colors">
               View Our Work
-            </a>
+            </Link>
           </div>
         </div>
       </div>

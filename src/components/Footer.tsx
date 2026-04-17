@@ -1,4 +1,6 @@
 import { Instagram, Twitter, Linkedin, Facebook, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import Logo from "./Logo";
 
 const Footer = () => {
   return (
@@ -6,10 +8,7 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-10 mb-12">
           <div>
-            <a href="#" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm">P</div>
-              <span className="text-lg font-semibold text-cta-foreground">Peace<span className="text-primary">Agency</span></span>
-            </a>
+            <div className="mb-4"><Logo variant="footer" /></div>
             <p className="text-sm text-footer-foreground mb-6">
               We help eCommerce brands grow, scale, and convert with world-class design and marketing.
             </p>
@@ -25,8 +24,14 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-cta-foreground mb-4 text-sm tracking-wider">QUICK LINKS</h4>
             <ul className="space-y-3 text-sm">
-              {["Home", "About Us", "Portfolio", "Pricing", "Contact"].map((link) => (
-                <li key={link}><a href="#" className="hover:text-primary transition-colors">{link}</a></li>
+              {[
+                { label: "Home", to: "/" },
+                { label: "About Us", to: "/about" },
+                { label: "Portfolio", to: "/portfolio" },
+                { label: "Pricing", to: "/pricing" },
+                { label: "Contact", to: "/contact" },
+              ].map((link) => (
+                <li key={link.label}><Link to={link.to} className="hover:text-primary transition-colors">{link.label}</Link></li>
               ))}
             </ul>
           </div>
@@ -35,7 +40,7 @@ const Footer = () => {
             <h4 className="font-semibold text-cta-foreground mb-4 text-sm tracking-wider">SERVICES</h4>
             <ul className="space-y-3 text-sm">
               {["Website Design", "SEO Optimization", "Email Marketing", "Social Media", "Video Ads"].map((link) => (
-                <li key={link}><a href="#" className="hover:text-primary transition-colors">{link}</a></li>
+                <li key={link}><Link to="/services" className="hover:text-primary transition-colors">{link}</Link></li>
               ))}
             </ul>
           </div>

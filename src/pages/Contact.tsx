@@ -31,8 +31,8 @@ const Contact = () => {
           <div className="grid lg:grid-cols-3 gap-8">
             <div className="space-y-6">
               {[
-                { icon: Mail, label: "Email", value: "hello@deepeace.agency" },
-                { icon: Phone, label: "Phone", value: "+1 (555) 123-4567" },
+                { icon: Mail, label: "Email", value: "deepeaceagency@gmail.com" },
+                { icon: Phone, label: "Phone", value: "​" },
                 { icon: MapPin, label: "Office", value: "Remote — Worldwide" },
               ].map((item) => (
                 <div key={item.label} className="flex items-start gap-4 p-5 bg-card border border-border rounded-xl">

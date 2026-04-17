@@ -1,4 +1,5 @@
 import { ArrowRight, Play } from "lucide-react";
+import { Link } from "react-router-dom";
 import heroLaptop from "@/assets/hero-laptop.jpg";
 
 const HeroSection = () => {
@@ -25,12 +26,12 @@ const HeroSection = () => {
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <a href="#contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-opacity">
+              <Link to="/contact" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-medium rounded-lg hover:opacity-90 transition-opacity">
                 Get Started <ArrowRight className="w-4 h-4" />
-              </a>
-              <a href="#portfolio" className="inline-flex items-center gap-2 px-6 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-secondary transition-colors">
+              </Link>
+              <Link to="/portfolio" className="inline-flex items-center gap-2 px-6 py-3 border border-border text-foreground font-medium rounded-lg hover:bg-secondary transition-colors">
                 <Play className="w-4 h-4" /> View Portfolio
-              </a>
+              </Link>
             </div>
 
             <div className="flex items-center gap-8 pt-4">

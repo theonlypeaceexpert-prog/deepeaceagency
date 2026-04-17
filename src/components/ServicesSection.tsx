@@ -1,4 +1,5 @@
 import { Globe, Search, Mail, Share2, Users, Video, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const services = [
   { icon: Globe, title: "Website Design", description: "Custom Shopify stores that convert visitors into buyers with stunning UX and blazing speed.", color: "bg-primary/10 text-primary" },
@@ -31,9 +32,9 @@ const ServicesSection = () => {
               </div>
               <h3 className="text-lg font-semibold text-foreground mb-2">{service.title}</h3>
               <p className="text-muted-foreground text-sm mb-4">{service.description}</p>
-              <a href="#" className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:gap-2 transition-all">
+              <Link to="/contact" className="inline-flex items-center gap-1 text-primary text-sm font-medium hover:gap-2 transition-all">
                 Learn More <ArrowRight className="w-3.5 h-3.5" />
-              </a>
+              </Link>
             </div>
           ))}
         </div>

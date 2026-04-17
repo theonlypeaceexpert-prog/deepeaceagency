@@ -24,8 +24,14 @@ const Footer = () => {
           <div>
             <h4 className="font-semibold text-cta-foreground mb-4 text-sm tracking-wider">QUICK LINKS</h4>
             <ul className="space-y-3 text-sm">
-              {["Home", "About Us", "Portfolio", "Pricing", "Contact"].map((link) => (
-                <li key={link}><a href="#" className="hover:text-primary transition-colors">{link}</a></li>
+              {[
+                { label: "Home", to: "/" },
+                { label: "About Us", to: "/about" },
+                { label: "Portfolio", to: "/portfolio" },
+                { label: "Pricing", to: "/pricing" },
+                { label: "Contact", to: "/contact" },
+              ].map((link) => (
+                <li key={link.label}><Link to={link.to} className="hover:text-primary transition-colors">{link.label}</Link></li>
               ))}
             </ul>
           </div>
@@ -34,7 +40,7 @@ const Footer = () => {
             <h4 className="font-semibold text-cta-foreground mb-4 text-sm tracking-wider">SERVICES</h4>
             <ul className="space-y-3 text-sm">
               {["Website Design", "SEO Optimization", "Email Marketing", "Social Media", "Video Ads"].map((link) => (
-                <li key={link}><a href="#" className="hover:text-primary transition-colors">{link}</a></li>
+                <li key={link}><Link to="/services" className="hover:text-primary transition-colors">{link}</Link></li>
               ))}
             </ul>
           </div>

@@ -1,6 +1,19 @@
-import { Instagram, Twitter, Linkedin, Facebook, ArrowRight } from "lucide-react";
+import { Instagram, Twitter, Facebook, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import Logo from "./Logo";
+
+const TikTokIcon = ({ className }: { className?: string }) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1.84-.1z"/>
+  </svg>
+);
+
+const socials = [
+  { Icon: Instagram, href: "https://www.instagram.com/deepeaceagency?igsh=MXNnanluN3o4NmJjaA==", label: "Instagram" },
+  { Icon: Twitter, href: "https://x.com/Olas_10", label: "Twitter" },
+  { Icon: Facebook, href: "https://www.facebook.com/share/18Eu65iy8N/", label: "Facebook" },
+  { Icon: TikTokIcon, href: "https://tiktok.com/@dee.peace0", label: "TikTok" },
+];
 
 const Footer = () => {
   return (
@@ -13,8 +26,8 @@ const Footer = () => {
               We help eCommerce brands grow, scale, and convert with world-class design and marketing.
             </p>
             <div className="flex gap-3">
-              {[Instagram, Twitter, Linkedin, Facebook].map((Icon, i) => (
-                <a key={i} href="#" className="w-9 h-9 border border-footer-foreground/20 rounded-lg flex items-center justify-center hover:bg-cta-foreground/5 transition-colors">
+              {socials.map(({ Icon, href, label }) => (
+                <a key={label} href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className="w-9 h-9 border border-footer-foreground/20 rounded-lg flex items-center justify-center hover:bg-cta-foreground/5 hover:text-primary transition-colors">
                   <Icon className="w-4 h-4" />
                 </a>
               ))}

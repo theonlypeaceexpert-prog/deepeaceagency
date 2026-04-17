@@ -1,4 +1,6 @@
 import { Instagram, Twitter, Linkedin, Facebook, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import Logo from "./Logo";
 
 const Footer = () => {
   return (
@@ -6,10 +8,7 @@ const Footer = () => {
       <div className="container mx-auto px-6">
         <div className="grid md:grid-cols-4 gap-10 mb-12">
           <div>
-            <a href="#" className="flex items-center gap-2 mb-4">
-              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm">P</div>
-              <span className="text-lg font-semibold text-cta-foreground">Peace<span className="text-primary">Agency</span></span>
-            </a>
+            <div className="mb-4"><Logo variant="footer" /></div>
             <p className="text-sm text-footer-foreground mb-6">
               We help eCommerce brands grow, scale, and convert with world-class design and marketing.
             </p>
